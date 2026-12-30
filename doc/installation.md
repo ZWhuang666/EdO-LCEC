@@ -93,6 +93,11 @@ pip install timm
 Download EdO-LCEC from GitHub and configure the environment path of the program.
 
 ```bash
+# Install Git and Git LFS
+sudo apt update
+sudo apt install -y git git-lfs
+git lfs install
+
 # clone git source
 cd ~
 git clone https://github.com/ZWhuang666/EdO-LCEC.git
