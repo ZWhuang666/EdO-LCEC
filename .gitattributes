@@ -1,2 +1,2 @@
 bin/toolbox filter=lfs diff=lfs merge=lfs -text
-bin/MobileSAM/notebooks/*.ipynb linguist-vendored
+*.ipynb linguist-detectable=false
