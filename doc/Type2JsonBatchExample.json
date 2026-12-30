@@ -1,0 +1,17 @@
+{
+    "targetFolder":"Type2JsonBatch_Edo",
+    "FoldersQty":3,
+    "motherFolder":"./KittiLeft",
+    "selFolder":["Kitt00","Kitt01","Kitt02"],
+    "pRCJson":["00Left","01Left","02Left"],
+    "trueJson":["00Left","01Left","02Left"],
+    "Remarks":"------------------------------------------------------------------------",
+    "Remarks1":"Example for how to prepare a jsonbatch file",
+    "Remarks2":"batchType=2 when this subject is not assigned", 
+    "Remarks3":"targetFolder is the appointed subfolder to save calibration results,the software will create this subfolder under each selFolder",
+    "Remarks4":"FoldersQty is the Qty of selFolders",
+    "Remarks5":"motherFolder is a folder include all selFolders",
+    "Remarks6":"selFolder are folders include all pics and lidars with the same true camera intrinsic settings",
+    "Remarks7":"pRCJson are json files to set cloud camera and picRenderChoice for the correspondence selFolder",
+    "Remarks8":"trueJson are json files include true camera RT for the correspondence selFolder"   
+}

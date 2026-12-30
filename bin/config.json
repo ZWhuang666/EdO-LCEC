@@ -1,0 +1,10 @@
+{
+    "path": {
+        "main": "/path_to_your_proj",
+        "ros": "/bin/python3",
+        "conda": "/path_to_your_conda_env/lib/python3.10/site-packages",
+        "sam": "/path_to_your_proj/bin/MobileSAM",
+        "dpa": "/path_to_your_proj/bin/DPA2"
+    },
+    "Debug": {}
+}

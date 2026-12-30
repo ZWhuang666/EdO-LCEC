@@ -1,0 +1,21 @@
+{
+    "targetFolder":"Type3JsonBatch_Edo",
+    "batchType":3,
+    "FoldersQty":2,
+    "picNum":[4540,4540],
+    "startF":[0,0],
+    "picGap":[10,10],
+    "dsNum":[454,454],
+    "motherFolder":"/path_to_your_dataset_root/KITTI",
+    "trueJsonSubFolder":"KittiJson",
+    "pRCJsonSubFolder":"KittiJson",
+    "selFolder":["KittLeft/Kitt00","KittRight/Kitt00"],
+    "pRCJson":["left/00Left","right/00Right"],
+    "trueJson":["left/00Left","right/00Right"],
+    "remarks": "-------------------------------------------------------------------------",
+    "remarks1": "this example is a json file for Edo test for Kitti left00 and right00 dataset",
+    "remarks2": "trueJsonSubFolder is the subfolder of motherFolder to save trueJson files",
+    "remarks3": "pRCJsonSubFolder is the subfolder of motherFolder to save pRCJson files",
+    "remarks4": "the full path of left00 pics and pointclouds is : /motherFolder/KittiLeft/Kitt00",
+    "remarks5": "the full path of trueJson for left00 is : /motherFolder/KittiJson/left/00Left.json"
+}

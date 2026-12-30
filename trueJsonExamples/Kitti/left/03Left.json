@@ -1,0 +1,35 @@
+{
+    "picRenderChoice":{
+        "fourNeighbor":false,
+        "eightNeighbor":true,
+        "baseGray":0,
+        "contrast":255,
+        "lowIntensity":0,
+        "zMin":-30.000000,
+        "zMax":30.000000,
+        "xMin":0.000000,
+        "xMax":100.000000,
+        "picWidth":1242,
+        "picHeight":375,
+        "samplingStep":1,
+        "dMin":0.000000,
+        "dMax":30.000000,
+        "color":true,
+        "OMP":true,
+        "OMPthreads":3,
+        "vectorN":1024,
+        "selfRotation":true,
+        "saveornot":false
+    },
+    "cloudCamera":{
+        "Intrinsic" : {
+            "K" : [[721.5377000000, 0.000000000000, 609.5593000000], [0.000000000000, 721.5377000000, 172.8540000000],[0, 0, 1]],
+            "D" : [[0], [0], [0], [0], [0]]
+        },
+        "Extrinsic":{
+            "R": [[ 1.193819460686541],[-1.2063483046639103],[ 1.2062106956175385]],
+            "T": [[0.0593721868404894],[-0.0748089053201805],[-0.2693869124059]]
+        }
+    },
+    "Remarks":"published with Edo"
+}    
